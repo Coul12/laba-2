@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f4; }
+        h1 { color: #333; text-align: center; }
+        form { max-width: 400px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        label { display: block; margin-bottom: 8px; font-weight: bold; }
+        input, button { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 4px; }
+        button { background-color: #007bff; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+        .radio-group { margin-bottom: 15px; }
+        .radio-group .title { display: block; margin-bottom: 5px; font-weight: bold; }  /* Заголовок отдельно */
+        .radio-options { display: flex; gap: 20px; align-items: center; }  /* Радиокнопки в строке */
+        .radio-option { display: flex; align-items: center; gap: 5px; }  /* Каждая опция: кнопка + текст */
+    </style>
+</head>
+<body>
+    <h1>Contact Me</h1>
+    <form action="" method="post">
+        <label for="surname">Фамилия</label>
+        <input type="text" id="surname" name="surname" required>
+        
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name" required>
+        
+        <label for="email">Электронная почта</label>
+        <input type="email" id="email" name="email" required>
+        
+        <label for="phone">Номер телефона</label>
+        <input type="tel" id="phone" name="phone" required>
+        
+        <div class="radio-group">
+            <label class="title">Согласие на обработку данных:</label>
+            <div class="radio-options">
+                <div class="radio-option">
+                    <input type="radio" id="agree" name="consent" value="yes" required>
+                    <label for="agree">Согласен</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="disagree" name="consent" value="no">
+                    <label for="disagree">Не согласен</label>
+                </div>
+            </div>
+        </div>
+        
+        <button type="submit">Отправить</button>
+    </form>
+</body>
+</html>
